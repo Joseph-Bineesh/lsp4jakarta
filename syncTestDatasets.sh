@@ -1,6 +1,6 @@
 # This script is used for syncing up jakarta-sample and demo-servlet-no-diagnostics project automatically. 
 # It should run at the root directory of lsp4jakarta before code check-in.
-# Recommended to be ran before buildAll.sh.
+# Recommended to be ran before buildAll.sh.    .
 #!/bin/bash
 set -e
 
